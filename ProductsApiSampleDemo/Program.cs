@@ -16,6 +16,7 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 app.UseCors("AllowAll");
+//
 
 // ? REMOVE THIS LINE
 // app.UseHttpsRedirection();
